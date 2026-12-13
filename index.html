@@ -283,6 +283,48 @@ html:not(.js) .cat-nav,html:not(.js) .tabs{display:none}
 @media (prefers-reduced-motion:reduce){
   *,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}
 }
+
+/* ---- flying books ---- */
+.flybooks{position:absolute;inset:0;pointer-events:none;z-index:0}
+.fbk{position:absolute;width:var(--w,46px);height:var(--h,190px);background:linear-gradient(90deg,rgba(0,0,0,.35),transparent 18%,transparent 82%,rgba(0,0,0,.3)),var(--c);border-radius:3px 4px 4px 3px;box-shadow:0 18px 30px rgba(0,0,0,.35);display:flex;align-items:center;justify-content:center;will-change:transform;opacity:.92}
+.fbk::before,.fbk::after{content:"";position:absolute;left:4px;right:4px;height:2px;background:var(--gold-l);opacity:.8}
+.fbk::before{top:14px}.fbk::after{bottom:14px}
+.fbk span{writing-mode:vertical-rl;transform:rotate(180deg);font-family:var(--sc);letter-spacing:.12em;font-size:13px;color:var(--gold-l);white-space:nowrap}
+.hero .wrap{position:relative;z-index:1}
+/* ---- open book with turning pages ---- */
+.tome{perspective:1800px;display:flex;justify-content:center}
+.book3d{position:relative;width:min(100%,520px);aspect-ratio:1.45;transform:rotateX(18deg) rotateZ(-4deg);transform-style:preserve-3d;filter:drop-shadow(0 40px 40px rgba(0,0,0,.45))}
+.book3d::before{content:"";position:absolute;inset:-14px -16px;background:var(--ox-d);border-radius:6px;transform:translateZ(-6px)}
+.pg,.flip>div{position:absolute;top:0;bottom:0;width:50%;background:linear-gradient(90deg,#efe3c6,#f8f0dc 30%,#f8f0dc);padding:9% 7%;box-sizing:border-box;display:flex;flex-direction:column;gap:7px;overflow:hidden}
+.pg.left{left:0;background:linear-gradient(270deg,#e6d6b3,#f8f0dc 22%,#f8f0dc);border-radius:4px 0 0 4px}
+.pg.right{right:0;border-radius:0 4px 4px 0}
+.pg i,.flip i{display:block;flex:none;height:5px;border-radius:3px;background:rgba(42,33,24,.22)}
+.pg i.s,.flip i.s{width:60%}
+.dropcap{font-family:var(--display);font-size:3.4rem;line-height:.8;color:var(--ox);font-weight:700}
+.folio{margin-top:auto;align-self:center;font-family:var(--sc);font-size:.85rem;color:var(--ink-soft)}
+.flip{position:absolute;top:0;bottom:0;left:50%;width:50%;transform-origin:left center;transform-style:preserve-3d;animation:turn 7.5s cubic-bezier(.45,.05,.3,1) infinite}
+.flip>div{width:100%;left:0;backface-visibility:hidden}
+.flip .fb{transform:rotateY(180deg);background:linear-gradient(270deg,#e6d6b3,#f8f0dc 22%,#f8f0dc)}
+.flip.f2{animation-delay:2.5s}.flip.f3{animation-delay:5s}
+@keyframes turn{0%,8%{transform:rotateY(0)}38%,100%{transform:rotateY(-180deg)}}
+@media (prefers-reduced-motion:reduce){.flip{animation:none}}
+/* ---- photo walk ---- */
+.walk{background:var(--green-d);color:var(--paper);padding:6rem 0 6rem;overflow:hidden}
+.walk-head{margin-bottom:3rem}.walk-head h2{font-size:clamp(2.6rem,6vw,4.8rem)}
+.walk-grid{max-width:1240px;margin:0 auto;padding:0 24px;display:grid;grid-template-columns:repeat(12,1fr);grid-auto-rows:90px;gap:18px}
+.wp{margin:0;position:relative;overflow:hidden;border-radius:3px;box-shadow:0 24px 50px rgba(0,0,0,.45)}
+.wp img{width:100%;height:118%;object-fit:cover;will-change:transform}
+.wp figcaption{position:absolute;left:0;right:0;bottom:0;padding:2.2rem 1rem .8rem;background:linear-gradient(transparent,rgba(10,20,15,.85));font-style:italic;font-size:1.02rem}
+.w-a{grid-column:1/6;grid-row:span 6}.w-b{grid-column:6/13;grid-row:span 4}
+.w-c{grid-column:6/9;grid-row:span 5}.w-d{grid-column:9/13;grid-row:span 5}
+.w-e{grid-column:1/6;grid-row:span 5}.w-f{grid-column:1/13;grid-row:span 0;display:none}
+@media (min-width:861px){.w-e{grid-column:1/4;grid-row:span 4}.w-f{display:block;grid-column:4/6;grid-row:span 4}.w-a{grid-row:span 5}}
+@media (max-width:860px){
+ .walk-grid{grid-template-columns:1fr 1fr;grid-auto-rows:80px}
+ .w-a{grid-column:1/3;grid-row:span 5}.w-b{grid-column:1/3;grid-row:span 3}
+ .w-c,.w-d{grid-column:span 1;grid-row:span 4}.w-e{grid-column:1/3;grid-row:span 4}
+ .book3d{width:88%}
+}
 </style>
 </head>
 <body>
@@ -338,6 +380,7 @@ html:not(.js) .cat-nav,html:not(.js) .tabs{display:none}
 
 <main id="main">
 <section class="hero" id="top">
+  <div class="flybooks" aria-hidden="true"><div class="fbk" style="--c:#6e1f22"><span>First Editions</span></div><div class="fbk" style="--c:#1d3550"><span>Maps</span></div><div class="fbk" style="--c:#7a5a1e"><span>Poetry</span></div><div class="fbk" style="--c:#2c4d3d"><span>Folio Society</span></div><div class="fbk" style="--c:#c46a2b"><span>King Penguins</span></div><div class="fbk" style="--c:#c49a2b"><span>Puffin</span></div><div class="fbk" style="--c:#3f5e33"><span>Natural History</span></div><div class="fbk" style="--c:#2a2a44"><span>Science Fiction</span></div><div class="fbk" style="--c:#8a2f2a"><span>Arthur Ransome</span></div><div class="fbk" style="--c:#4e1417"><span>Plays</span></div><div class="fbk" style="--c:#24403a"><span>Music</span></div><div class="fbk" style="--c:#5b3b22"><span>Travel</span></div><div class="fbk" style="--c:#a13b3b"><span>Enid Blyton</span></div><div class="fbk" style="--c:#334a5e"><span>Archaeology</span></div></div>
   <div class="wrap">
     <div>
       <p class="kicker">42 High Street · Higher Buxton · since 1997</p>
@@ -350,15 +393,35 @@ html:not(.js) .cat-nav,html:not(.js) .tabs{display:none}
       </div>
       <p class="status" id="status">Mon–Sat 10am–5pm · Sun 12–4pm</p>
     </div>
-    <figure class="frame">
-      <img src="img/building-day.jpg" width="1080" height="1350" alt="Scrivener's tall stone corner building on Buxton High Street, with a '5 floors of books' sign on the wall and an open shop door beneath a dark green fascia">
-      <figcaption>Look up: the sign on the wall says it plainly. Five floors of books.</figcaption>
-    </figure>
+    <div class="tome" aria-hidden="true">
+      <div class="book3d">
+        <div class="pg left"><span class="dropcap">S</span><i></i><i></i><i></i><i></i><i></i><i></i><i class="s"></i><i></i><i></i><i></i><i class="s"></i></div>
+        <div class="pg right"><i></i><i></i><i></i><i class="s"></i><i></i><i></i><i></i><i></i><i></i><i class="s"></i><b class="folio">42</b></div>
+        <div class="flip f1"><div class="fa"><i></i><i></i><i></i><i></i><i class="s"></i><i></i><i></i></div><div class="fb"><i></i><i></i><i class="s"></i><i></i><i></i><i></i></div></div>
+        <div class="flip f2"><div class="fa"><i></i><i class="s"></i><i></i><i></i><i></i><i></i></div><div class="fb"><i></i><i></i><i></i><i class="s"></i><i></i></div></div>
+        <div class="flip f3"><div class="fa"><i></i><i></i><i></i><i class="s"></i><i></i></div><div class="fb"><i></i><i class="s"></i><i></i><i></i><i></i><i></i></div></div>
+      </div>
+    </div>
   </div>
 </section>
 <svg class="marble-band" viewBox="0 0 1200 46" preserveAspectRatio="none" aria-hidden="true"><rect x="-60" y="-30" width="1320" height="106" fill="url(#mstripes)" filter="url(#marble)"/></svg>
 
 <!-- ============ SIGNATURE: the building cross-section ============ -->
+<section class="walk" aria-labelledby="walk-h">
+  <div class="wrap walk-head">
+    <p class="kicker">A walk round the shop</p>
+    <h2 id="walk-h">Come in out of the cold.</h2>
+  </div>
+  <div class="walk-grid">
+    <figure class="wp w-a" data-from="-1"><img src="img/building-snow.jpg" alt="Scrivener's corner building at dusk in winter, the shop windows lit" loading="lazy"><figcaption>Winter dusk on the High Street</figcaption></figure>
+    <figure class="wp w-b" data-from="1"><img src="img/shopfront-night.jpg" alt="The shopfront at night, the lit window crammed with books" loading="lazy"><figcaption>Lights on, windows full of books</figcaption></figure>
+    <figure class="wp w-c" data-from="-1"><img src="img/window.jpg" alt="The shop window decorated for Halloween with books, paper bats and sugar skulls" loading="lazy"><figcaption>The window, dressed for Halloween</figcaption></figure>
+    <figure class="wp w-d" data-from="1"><img src="img/counter.jpg" alt="Walking sticks for sale beside the counter, shelves of books behind" loading="lazy"><figcaption>Walking sticks by the counter</figcaption></figure>
+    <figure class="wp w-e" data-from="-1"><img src="img/bindery-press.jpg" alt="An old blue cast-iron book press in the bindery, rolls of decorative paper behind" loading="lazy"><figcaption>The bindery's old book press</figcaption></figure>
+    <figure class="wp w-f" data-from="1"><img src="img/marbled-binding.jpg" alt="An old half-leather binding with marbled paper boards" loading="lazy"><figcaption>Marbled boards, half leather</figcaption></figure>
+  </div>
+</section>
+
 <section class="stairs paper-grain" id="stairs" aria-labelledby="stairs-title">
   <div class="wrap">
     <div class="stairs-head">
@@ -927,6 +990,38 @@ html:not(.js) .cat-nav,html:not(.js) .tabs{display:none}
       gsap.from(el,{y:30,duration:.8,ease:'power2.out',scrollTrigger:{trigger:el,start:'top 92%',once:true}});
     });
     gsap.from('.bind-pics figure',{y:50,duration:1,stagger:.15,ease:'power2.out',scrollTrigger:{trigger:'.bind-pics',start:'top 88%',once:true}});
+  }
+})();
+
+/* ---- hero: books fly in from both sides ---- */
+document.querySelectorAll('.pg,.flip>div').forEach(function(pg){var n=pg.querySelectorAll('i').length;for(var k=n;k<15;k++){var e=document.createElement('i');if(k%5==4)e.className='s';pg.insertBefore(e,pg.querySelector('.folio'));}});
+(function(){
+  var reduce=window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  var hero=document.querySelector('.hero'), bs=[].slice.call(document.querySelectorAll('.fbk'));
+  var W=hero.clientWidth, H=hero.clientHeight, mob=W<860;
+  var spots=mob?[[4,4],[78,3],[88,22],[2,30],[90,62],[6,70],[60,88],[20,90]]:
+   [[3,6],[12,62],[46,4],[2,40],[56,82],[30,88],[94,8],[86,48],[96,80],[70,4],[40,70],[22,30],[80,90],[64,40]];
+  bs.forEach(function(b,k){
+    if(k>=spots.length){b.style.display='none';return;}
+    var h=(mob?120:150)+((k*37)%70); b.style.setProperty('--h',h+'px'); b.style.setProperty('--w',(mob?30:36)+((k*13)%18)+'px');
+    b.style.left=spots[k][0]+'%'; b.style.top=spots[k][1]+'%';
+    var rot=((k*47)%60)-30, side=spots[k][0]<50?-1:1;
+    b.style.transform='rotate('+rot+'deg)';
+    if(mob||(spots[k][0]>38&&spots[k][0]<62&&spots[k][1]>15&&spots[k][1]<75)) b.style.opacity=mob?.6:.35;
+    if(reduce||!window.gsap) return;
+    gsap.from(b,{x:side*W*0.8,y:(Math.random()-.5)*300,rotation:rot+side*200,duration:1.6,delay:.1+k*.07,ease:'power3.out'});
+    gsap.to(b,{y:'-=18',rotation:rot+side*5,duration:3+(k%4)*.6,yoyo:true,repeat:-1,ease:'sine.inOut',delay:1.8});
+    if(window.ScrollTrigger) gsap.to(b,{x:side*260,y:-160,rotation:rot+side*60,ease:'none',scrollTrigger:{trigger:hero,start:'top top',end:'bottom top',scrub:true}});
+  });
+  if(!reduce&&window.gsap){
+    gsap.from('.book3d',{y:80,rotateX:70,opacity:0,duration:1.4,delay:.4,ease:'power3.out'});
+    if(window.ScrollTrigger){
+      document.querySelectorAll('.wp').forEach(function(f){
+        var d=+f.dataset.from;
+        gsap.from(f,{x:d*220,rotation:d*6,opacity:0,clipPath:'inset(0 0 100% 0)',ease:'power3.out',scrollTrigger:{trigger:f,start:'top 98%',end:'top 55%',scrub:1}});
+        gsap.fromTo(f.querySelector('img'),{yPercent:-9},{yPercent:0,ease:'none',scrollTrigger:{trigger:f,start:'top bottom',end:'bottom top',scrub:true}});
+      });
+    }
   }
 })();
 </script>
