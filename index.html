@@ -1,0 +1,934 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Scrivener's Books &amp; Bookbinding · Five floors of second-hand books in Buxton</title>
+<meta name="description" content="Around 40,000 second-hand and antiquarian books over five floors of a Victorian building on Buxton's High Street, with an in-house bindery for repairs and rebinding. Open seven days.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=Cormorant+SC:wght@500;600;700&family=EB+Garamond:ital,wght@0,400;0,500;1,400&display=swap" rel="stylesheet">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BookStore",
+  "name": "Scrivener's Books & Bookbinding",
+  "url": "https://www.scrivenersbooks.co.uk/",
+  "telephone": "+44 1298 73100",
+  "email": "books@scrivenersbooks.co.uk",
+  "foundingDate": "1997",
+  "founder": {"@type": "Person", "name": "Alastair Scrivener"},
+  "description": "Second-hand and antiquarian bookshop with around 40,000 books over five floors, and an in-house bindery offering bookbinding, repair and restoration.",
+  "image": "img/building-day.jpg",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "42 High Street",
+    "addressLocality": "Buxton",
+    "addressRegion": "Derbyshire",
+    "postalCode": "SK17 6HB",
+    "addressCountry": "GB"
+  },
+  "openingHoursSpecification": [
+    {"@type": "OpeningHoursSpecification", "dayOfWeek": ["Monday","Tuesday","Wednesday","Thursday","Friday","Saturday"], "opens": "10:00", "closes": "17:00"},
+    {"@type": "OpeningHoursSpecification", "dayOfWeek": "Sunday", "opens": "12:00", "closes": "16:00"}
+  ],
+  "sameAs": [
+    "https://www.facebook.com/scrivenersbooks",
+    "https://www.instagram.com/scrivenersbookshop",
+    "https://www.x.com/scrivenersbooks",
+    "https://www.abebooks.co.uk/scriveners-books-and-bookbinding-derbyshire/52205647/sf"
+  ],
+  "makesOffer": [
+    {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Bookbinding, book repair and restoration"}}
+  ]
+}
+</script>
+<style>
+:root{
+  --green:#1f3a2e; --green-d:#13261d; --green-l:#2c4d3d;
+  --ox:#6e1f22; --ox-d:#4e1417;
+  --paper:#f4ecd9; --paper-2:#eadcbd; --paper-3:#dcc9a2;
+  --ink:#2a2118; --ink-soft:#5a4a39;
+  --gold:#b48a35; --gold-l:#d8b765;
+  --serif:"EB Garamond", Georgia, "Times New Roman", serif;
+  --display:"Cormorant Garamond", Georgia, serif;
+  --sc:"Cormorant SC", "Cormorant Garamond", Georgia, serif;
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+html.lenis,html.lenis body{height:auto}
+.lenis.lenis-smooth{scroll-behavior:auto!important}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--serif);font-size:1.13rem;line-height:1.6;overflow-x:hidden}
+img{max-width:100%;display:block;height:auto}
+a{color:var(--ox)}
+a:hover{color:var(--green)}
+:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
+.sc{font-family:var(--sc);letter-spacing:.08em}
+.wrap{width:min(1180px,100% - 2.5rem);margin-inline:auto}
+.skip{position:absolute;left:-9999px}
+.skip:focus{left:1rem;top:1rem;z-index:99;background:var(--paper);padding:.5rem 1rem}
+h1,h2,h3{font-family:var(--display);font-weight:600;line-height:1.08;margin:0 0 .5em;color:inherit}
+h2{font-size:clamp(2.1rem,4.4vw,3.4rem)}
+h3{font-size:1.6rem}
+p{margin:0 0 1em}
+.kicker{font-family:var(--sc);letter-spacing:.16em;font-size:.95rem;color:var(--gold);margin-bottom:.8rem;display:flex;align-items:center;gap:.7rem}
+.kicker::before{content:"";width:2.2rem;height:1px;background:currentColor}
+.paper-grain{background-image:radial-gradient(rgba(120,90,40,.06) 1px,transparent 1.2px),radial-gradient(rgba(120,90,40,.05) 1px,transparent 1.2px);background-size:7px 7px,11px 11px;background-position:0 0,3px 5px}
+
+/* ---------- header ---------- */
+.top{position:sticky;top:0;z-index:40;background:rgba(19,38,29,.96);color:var(--paper);border-bottom:1px solid rgba(216,183,101,.35)}
+.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:1rem;min-height:64px}
+.brand{display:flex;align-items:center;gap:.7rem;color:var(--paper);text-decoration:none}
+.brand svg{flex:none}
+.brand b{font-family:var(--display);font-size:1.35rem;font-weight:700;display:block;line-height:1}
+.brand span{font-family:var(--sc);font-size:.78rem;letter-spacing:.16em;color:var(--gold-l)}
+.top nav{display:flex;gap:1.4rem;align-items:center}
+.top nav a{color:var(--paper);text-decoration:none;font-family:var(--sc);letter-spacing:.1em;font-size:1rem}
+.top nav a:hover{color:var(--gold-l)}
+.top .call{border:1px solid var(--gold);padding:.35rem .9rem;border-radius:2px;color:var(--gold-l)!important}
+@media (max-width:860px){.top nav a:not(.call){display:none}}
+@media (max-width:420px){.brand span{display:none}.top .call{padding:.3rem .6rem;font-size:.92rem}}
+
+/* ---------- hero ---------- */
+.hero{background:var(--green);color:var(--paper);position:relative;overflow:hidden}
+.hero .wrap{display:grid;grid-template-columns:1.1fr .9fr;gap:3.5rem;align-items:center;padding:4.5rem 0 5rem}
+.hero h1{font-size:clamp(3rem,7.4vw,6.2rem);font-weight:600;letter-spacing:-.01em;margin-bottom:.35em}
+.hero h1 em{font-style:italic;color:var(--gold-l);font-weight:500}
+.hero .lede{font-size:1.28rem;max-width:34em;color:#efe5cf}
+.hero .meta{display:flex;flex-wrap:wrap;gap:.4rem 1.4rem;margin:1.6rem 0 2rem;font-family:var(--sc);letter-spacing:.1em;color:var(--gold-l);font-size:1.02rem}
+.btns{display:flex;flex-wrap:wrap;gap:.8rem}
+.btn{display:inline-flex;align-items:center;gap:.5rem;font-family:var(--sc);letter-spacing:.12em;font-size:1.05rem;padding:.75rem 1.4rem;text-decoration:none;border:1px solid var(--gold);color:var(--green-d);background:var(--gold-l);border-radius:2px;transition:background .2s,color .2s}
+.btn:hover{background:var(--paper);color:var(--green-d)}
+.btn.ghost{background:transparent;color:var(--paper)}
+.btn.ghost:hover{background:rgba(255,255,255,.08);color:var(--gold-l)}
+.btn.dark{background:var(--green);color:var(--paper);border-color:var(--green)}
+.btn.dark:hover{background:var(--ox);border-color:var(--ox);color:var(--paper)}
+.status{display:inline-block;margin-top:1.4rem;font-size:1rem;color:#d9ceb4}
+.status b{color:var(--gold-l);font-weight:500}
+.frame{position:relative;padding:14px;background:linear-gradient(135deg,#c9a24c,#8a6a26 40%,#d8b765 60%,#7a5a1e);box-shadow:0 30px 60px rgba(0,0,0,.35);transform:rotate(1.2deg)}
+.frame img{aspect-ratio:4/5;object-fit:cover;width:100%;border:3px solid var(--green-d)}
+.frame figcaption{position:absolute;left:-1.4rem;bottom:2rem;background:var(--paper);color:var(--ink);font-size:.95rem;padding:.6rem .9rem;max-width:15rem;box-shadow:0 8px 20px rgba(0,0,0,.25);transform:rotate(-2.5deg);font-style:italic}
+.marble-band{display:block;width:100%;height:46px}
+.marble-band.tall{height:90px}
+@media (max-width:900px){.hero .wrap{grid-template-columns:1fr;gap:2.5rem;padding:3rem 0 3.5rem}.frame{max-width:440px;transform:none;margin-inline:auto}.frame figcaption{left:.6rem}}
+
+/* ---------- staircase / cross-section ---------- */
+.stairs{padding:5.5rem 0 5rem}
+.stairs-head{display:grid;grid-template-columns:1fr 1fr;gap:3rem;align-items:end;margin-bottom:2.5rem}
+.stairs-head p{color:var(--ink-soft);max-width:32em}
+.stairs-head .kicker{color:var(--ox)}
+.building-grid{display:grid;grid-template-columns:minmax(300px,440px) 1fr;gap:3rem;align-items:start}
+.building{position:relative}
+.building svg{width:100%;height:auto;display:block;overflow:visible}
+.floor{cursor:pointer;outline:none}
+.floor .room{fill:#efe3c6;transition:fill .35s}
+.floor:hover .room{fill:#f6ecd4}
+.floor.on .room{fill:#fbf3df}
+.floor .glow{opacity:0;transition:opacity .35s}
+.floor.on .glow{opacity:1}
+.floor .flabel{font-family:var(--sc);font-size:15px;letter-spacing:.12em;fill:var(--ink-soft);transition:fill .3s}
+.floor.on .flabel{fill:var(--ox);font-weight:700}
+.floor:focus-visible .room{stroke:var(--gold);stroke-width:4}
+.lift{display:flex;gap:.5rem;justify-content:center;margin-top:1.2rem;flex-wrap:wrap}
+.lift button{width:3.1rem;height:3.1rem;border-radius:50%;border:2px solid var(--gold);background:var(--paper);font-family:var(--sc);font-size:1.25rem;font-weight:700;color:var(--green);cursor:pointer;transition:background .25s,color .25s,transform .2s;box-shadow:inset 0 -3px 0 rgba(0,0,0,.08)}
+.lift button:hover{transform:translateY(-2px)}
+.lift button[aria-pressed="true"]{background:var(--green);color:var(--gold-l)}
+.lift-cap{text-align:center;font-size:.92rem;color:var(--ink-soft);margin-top:.6rem;font-style:italic}
+.panels{position:relative;min-height:520px}
+.panel{background:var(--paper);border:1px solid var(--paper-3);box-shadow:0 1px 0 #fff inset,0 18px 40px rgba(60,40,10,.12);padding:2.2rem 2.4rem 2rem;position:relative}
+.panel::before{content:"";position:absolute;inset:8px;border:1px solid rgba(180,138,53,.45);pointer-events:none}
+.js .panel{display:none}
+.js .panel.on{display:block;animation:pageIn .5s ease both}
+@keyframes pageIn{from{transform:translateY(10px)}to{transform:none}}
+.panel + .panel{margin-top:1.5rem}
+.js .panel + .panel{margin-top:0}
+.panel .level{font-family:var(--sc);letter-spacing:.16em;color:var(--gold);font-size:.95rem}
+.panel h3{font-size:2.3rem;margin:.1em 0 .45em;color:var(--green)}
+.panel .flights{float:right;font-family:var(--sc);font-size:.9rem;letter-spacing:.1em;color:var(--ox);border:1px solid var(--ox);padding:.15rem .6rem;margin:.2rem 0 .5rem 1rem}
+.panel ul{list-style:none;padding:0;margin:0 0 1.2rem}
+.panel li{padding:.42rem 0 .42rem 1.6rem;position:relative;border-bottom:1px dotted var(--paper-3)}
+.panel li::before{content:"❧";position:absolute;left:0;color:var(--gold);font-size:1rem;top:.45rem}
+.panel .pfig{display:grid;grid-template-columns:150px 1fr;gap:1.2rem;align-items:center;margin:1.2rem 0}
+.panel .pfig img{aspect-ratio:1;object-fit:cover;border:6px solid #fff;box-shadow:0 6px 14px rgba(0,0,0,.18);transform:rotate(-2deg)}
+.panel .pfig p{font-style:italic;color:var(--ink-soft);font-size:1rem;margin:0}
+.panel .go{font-family:var(--sc);letter-spacing:.1em;text-decoration:none;font-size:1.05rem;border-bottom:1px solid currentColor}
+.floor-note{font-size:.92rem;color:var(--ink-soft);font-style:italic;margin-top:1rem}
+@media (max-width:900px){
+  .stairs{padding:4rem 0}
+  .stairs-head{grid-template-columns:1fr;gap:.5rem}
+  .building-grid{grid-template-columns:1fr;gap:1.5rem}
+  .building{max-width:380px;margin-inline:auto;width:100%}
+  .panels{min-height:0}
+  .panel{padding:1.8rem 1.4rem}
+  .panel .pfig{grid-template-columns:100px 1fr}
+}
+
+/* ---------- card catalogue ---------- */
+.story{background:var(--green-d);color:var(--paper);padding:5.5rem 0 6rem;position:relative}
+.story .wrap{display:grid;grid-template-columns:1fr 1.25fr;gap:4rem;align-items:start}
+.story h2{color:var(--paper)}
+.story .intro p{color:#e6dcc4}
+.snowpic{margin:2rem 0 0;max-width:340px}
+.snowpic img{aspect-ratio:788/971;object-fit:cover;border:8px solid var(--paper);box-shadow:0 20px 40px rgba(0,0,0,.4);transform:rotate(-2deg)}
+.snowpic figcaption{font-size:.95rem;color:#cfc3a7;font-style:italic;margin-top:.9rem}
+.story .wrap > div{min-width:0}
+.cabinet{background:linear-gradient(#6a4526,#4b2f18);border-radius:6px;padding:20px 20px 26px;box-shadow:0 30px 50px rgba(0,0,0,.45),inset 0 2px 0 rgba(255,255,255,.12)}
+.drawer{position:relative;background:linear-gradient(#5a3a1f,#3f2711);border-radius:4px;padding:0 14px 18px;box-shadow:inset 0 10px 18px rgba(0,0,0,.45)}
+.tabs{display:flex;align-items:flex-end;gap:4px;height:92px;padding-top:12px;overflow:hidden}
+.tabs button{flex:1;min-width:0;height:62px;background:linear-gradient(#fbf6e8,#efe5cc);border:1px solid #cdbb92;border-bottom:none;border-radius:8px 8px 0 0;font-family:var(--sc);font-size:.92rem;letter-spacing:.06em;color:var(--ink-soft);cursor:pointer;padding:.4rem .2rem 0;line-height:1.1;transition:height .3s,background .3s,color .3s;position:relative;align-self:flex-end;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.tabs button:nth-child(odd){height:54px}
+.tabs button:hover{height:70px}
+.tabs button[aria-selected="true"]{height:84px;background:#fffaf0;color:var(--ox);font-weight:700}
+.tabs button::after{content:"";position:absolute;left:50%;top:6px;width:6px;height:6px;margin-left:-3px;border-radius:50%;background:#bba878}
+.drawer-front{height:30px;background:linear-gradient(#7a5230,#5c3b1f);border-radius:0 0 4px 4px;margin:0 -14px -18px;display:flex;align-items:center;justify-content:center;gap:1rem}
+.drawer-front .label{background:#e9dcbf;color:var(--ink);font-family:var(--sc);font-size:.8rem;letter-spacing:.14em;padding:.1rem .8rem;border:2px solid #b49a5e}
+.drawer-front .pull{width:46px;height:12px;border-radius:0 0 20px 20px;background:linear-gradient(#e2c477,#8c6a26);box-shadow:0 2px 3px rgba(0,0,0,.4)}
+.cards{position:relative;margin-top:1.4rem}
+.card{background:#fffaf0;color:var(--ink);padding:1.8rem 2rem 1.6rem;border-radius:3px;box-shadow:0 14px 28px rgba(0,0,0,.35);position:relative;background-image:repeating-linear-gradient(transparent 0 31px,rgba(110,31,34,.12) 31px 32px);background-position:0 6px}
+.card::before{content:"";position:absolute;left:0;right:0;top:54px;height:2px;background:rgba(110,31,34,.4)}
+.card .no{font-family:var(--sc);letter-spacing:.14em;font-size:.9rem;color:var(--ox);display:flex;justify-content:space-between}
+.card h3{font-size:1.7rem;margin:1.5rem 0 1rem;color:var(--green)}
+.card p{line-height:2rem;margin:0 0 .2rem}
+.card .src{font-size:.85rem;color:var(--ink-soft);font-style:italic;margin-top:.8rem;line-height:1.4}
+.card .hole{position:absolute;left:50%;bottom:12px;width:14px;height:14px;margin-left:-7px;border-radius:50%;background:var(--green-d);box-shadow:inset 0 2px 3px rgba(0,0,0,.6)}
+.js .card{display:none}
+.js .card.on{display:block;animation:cardUp .45s cubic-bezier(.2,.8,.2,1) both}
+@keyframes cardUp{from{transform:translateY(30px) rotate(-1.5deg)}to{transform:none}}
+.card + .card{margin-top:1.2rem}
+.js .card + .card{margin-top:0}
+.cat-nav{display:flex;justify-content:space-between;margin-top:1rem}
+.cat-nav button{background:none;border:1px solid rgba(216,183,101,.6);color:var(--gold-l);font-family:var(--sc);letter-spacing:.1em;font-size:1rem;padding:.4rem 1rem;cursor:pointer;border-radius:2px}
+.cat-nav button:hover{background:rgba(216,183,101,.12)}
+html:not(.js) .cat-nav,html:not(.js) .tabs{display:none}
+@media (max-width:900px){.story{padding:4rem 0}.story .wrap{grid-template-columns:1fr;gap:2.5rem}.snowpic{max-width:260px}.tabs button{font-size:.78rem;letter-spacing:0}.card{padding:1.5rem 1.3rem 1.6rem}}
+
+/* ---------- bindery ---------- */
+.bindery{padding:6rem 0}
+.bindery .wrap{display:grid;grid-template-columns:.95fr 1.05fr;gap:4rem;align-items:center}
+.bindery .kicker{color:var(--ox)}
+.bind-pics{position:relative;min-height:560px}
+.bind-pics figure{margin:0;position:absolute}
+.bind-pics .a{left:0;top:0;width:62%}
+.bind-pics .b{right:0;bottom:0;width:52%}
+.bind-pics img{border:8px solid #fff;box-shadow:0 18px 36px rgba(60,40,10,.25)}
+.bind-pics .a img{aspect-ratio:4/5;object-fit:cover;transform:rotate(-2deg)}
+.bind-pics .b img{aspect-ratio:1100/1547;object-fit:cover;transform:rotate(2.5deg)}
+.bind-pics figcaption{font-size:.9rem;font-style:italic;color:var(--ink-soft);margin-top:.6rem;padding-left:.4rem}
+.ask{display:grid;grid-template-columns:1fr 1fr;gap:.2rem 1.6rem;margin:1.6rem 0;padding:1.4rem 1.6rem;border-top:2px solid var(--green);border-bottom:2px solid var(--green);background:rgba(234,220,189,.45)}
+.ask h3{grid-column:1/-1;font-family:var(--sc);font-size:1.1rem;letter-spacing:.14em;color:var(--green);margin-bottom:.4rem}
+.ask span{padding:.25rem 0 .25rem 1.4rem;position:relative}
+.ask span::before{content:"";position:absolute;left:0;top:.85em;width:.7rem;height:1px;background:var(--gold)}
+.callout{display:flex;gap:1rem;align-items:flex-start;background:var(--green);color:var(--paper);padding:1.3rem 1.5rem;margin-top:1.6rem}
+.callout svg{flex:none;margin-top:.2rem}
+.callout p{margin:0}
+.callout a{color:var(--gold-l)}
+@media (max-width:900px){.bindery{padding:4rem 0}.bindery .wrap{grid-template-columns:1fr;gap:2.5rem}.bind-pics{min-height:0;display:grid;grid-template-columns:1fr 1fr;gap:1rem}.bind-pics figure{position:static;width:auto!important}.ask{grid-template-columns:1fr}}
+
+/* ---------- voices ---------- */
+.voices{background:var(--paper-2);padding:5.5rem 0;position:relative}
+.voices-head{display:flex;justify-content:space-between;align-items:end;gap:2rem;flex-wrap:wrap;margin-bottom:2.8rem}
+.voices-head .kicker{color:var(--ox)}
+.rating{font-family:var(--display);font-size:1.25rem;color:var(--ink-soft)}
+.rating b{font-size:2.8rem;color:var(--green);font-weight:700;margin-right:.3rem}
+.slips{display:grid;grid-template-columns:repeat(3,1fr);gap:2rem}
+.slip{margin:0;background:#fdf8ea;padding:1.6rem 1.6rem 1.4rem;position:relative;box-shadow:0 10px 24px rgba(60,40,10,.15);border-top:26px solid var(--ox)}
+.slip:nth-child(2){border-top-color:var(--green);transform:translateY(1.4rem)}
+.slip:nth-child(3){border-top-color:#7b6326}
+.slip::before{content:"Readers' slip";position:absolute;top:-22px;left:1.2rem;font-family:var(--sc);letter-spacing:.16em;font-size:.8rem;color:#f4ecd9}
+.slip blockquote{margin:0 0 1.2rem;font-family:var(--display);font-size:1.45rem;line-height:1.3;font-style:italic}
+.slip footer{font-family:var(--sc);letter-spacing:.1em;font-size:.95rem;color:var(--ink-soft);border-top:1px dashed var(--paper-3);padding-top:.7rem}
+.voices .more{margin-top:3.4rem;font-style:italic;color:var(--ink-soft);text-align:center}
+@media (max-width:900px){.voices{padding:4rem 0}.slips{grid-template-columns:1fr;gap:2.4rem}.slip:nth-child(2){transform:none}}
+
+/* ---------- beyond ---------- */
+.beyond{padding:6rem 0}
+.beyond-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:2.4rem;margin-top:2.4rem}
+.beyond .kicker{color:var(--ox)}
+.leaf{border-left:3px solid var(--gold);padding:.2rem 0 .2rem 1.5rem}
+.leaf h3{color:var(--green)}
+.leaf p{color:var(--ink-soft)}
+.window-strip{display:grid;grid-template-columns:1.1fr 1fr 1fr;gap:1rem;margin-top:3rem}
+.window-strip img{width:100%;height:280px;object-fit:cover}
+@media (max-width:900px){.beyond{padding:4rem 0}.beyond-grid{grid-template-columns:1fr;gap:2rem}.window-strip{grid-template-columns:1fr 1fr}.window-strip img{height:200px}.window-strip img:first-child{grid-column:1/-1}}
+
+/* ---------- visit ---------- */
+.visit{background:var(--green);color:var(--paper);padding:5.5rem 0 5rem}
+.visit h2{color:var(--paper)}
+.visit-grid{display:grid;grid-template-columns:1fr 1fr 1.1fr;gap:3rem;margin-top:2rem}
+.visit h3{font-family:var(--sc);font-size:1.15rem;letter-spacing:.14em;color:var(--gold-l);margin-bottom:.8rem}
+.visit address{font-style:normal;font-size:1.2rem;line-height:1.55;margin-bottom:1.2rem}
+.visit a{color:var(--paper)}
+.visit a:hover{color:var(--gold-l)}
+.hours{width:100%;border-collapse:collapse;font-size:1.08rem}
+.hours td{padding:.38rem 0;border-bottom:1px solid rgba(216,183,101,.22)}
+.hours td:last-child{text-align:right;font-variant-numeric:oldstyle-nums}
+.hours tr.today td{color:var(--gold-l);font-weight:500}
+.hours-src{font-size:.85rem;color:#bfb497;font-style:italic;margin-top:.6rem}
+.contact-list{list-style:none;padding:0;margin:0}
+.contact-list li{margin-bottom:.9rem}
+.contact-list small{display:block;font-family:var(--sc);letter-spacing:.12em;color:var(--gold-l);font-size:.85rem}
+.contact-list a{font-size:1.25rem;text-decoration:none;border-bottom:1px solid rgba(216,183,101,.5);word-break:break-word}
+.mapcard{background:var(--paper);color:var(--ink);padding:1rem;box-shadow:0 20px 40px rgba(0,0,0,.3)}
+.mapcard svg{width:100%;height:auto;display:block}
+.mapcard .btn{margin-top:1rem;width:100%;justify-content:center}
+@media (max-width:980px){.visit{padding:4rem 0}.visit-grid{grid-template-columns:1fr 1fr}.mapcard{grid-column:1/-1}}
+@media (max-width:620px){.visit-grid{grid-template-columns:1fr}}
+
+/* ---------- footer ---------- */
+.foot{background:var(--green-d);color:#cfc3a7;padding:2.6rem 0;font-size:.98rem}
+.foot .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:1.2rem;align-items:center}
+.foot a{color:var(--gold-l)}
+.foot nav{display:flex;gap:1.2rem;flex-wrap:wrap}
+
+@media (prefers-reduced-motion:reduce){
+  *,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<!-- shared SVG defs: marbled endpaper -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+  <defs>
+    <linearGradient id="mstripes" x1="0" y1="0" x2="0.18" y2="0" spreadMethod="repeat">
+      <stop offset="0" stop-color="#1f3a2e"/>
+      <stop offset=".22" stop-color="#2c4d3d"/>
+      <stop offset=".3" stop-color="#d8b765"/>
+      <stop offset=".36" stop-color="#f4ecd9"/>
+      <stop offset=".48" stop-color="#6e1f22"/>
+      <stop offset=".62" stop-color="#13261d"/>
+      <stop offset=".72" stop-color="#3b5f7a"/>
+      <stop offset=".8" stop-color="#eadcbd"/>
+      <stop offset=".9" stop-color="#4e1417"/>
+      <stop offset="1" stop-color="#1f3a2e"/>
+    </linearGradient>
+    <filter id="marble" x="-5%" y="-20%" width="110%" height="140%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.006 0.035" numOctaves="3" seed="11" result="n"/>
+      <feDisplacementMap in="SourceGraphic" in2="n" scale="90" xChannelSelector="R" yChannelSelector="G"/>
+    </filter>
+    <pattern id="books" width="44" height="30" patternUnits="userSpaceOnUse">
+      <rect x="0" y="4" width="6" height="25" fill="#6e1f22"/>
+      <rect x="7" y="8" width="5" height="21" fill="#1f3a2e"/>
+      <rect x="13" y="2" width="7" height="27" fill="#8a6a26"/>
+      <rect x="21" y="6" width="4" height="23" fill="#3b5f7a"/>
+      <rect x="26" y="3" width="6" height="26" fill="#4e1417"/>
+      <rect x="33" y="9" width="5" height="20" fill="#2c4d3d"/>
+      <rect x="39" y="5" width="4" height="24" fill="#b48a35"/>
+      <rect x="0" y="29" width="44" height="1.5" fill="#5a3a1f"/>
+    </pattern>
+  </defs>
+</svg>
+
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="#top" aria-label="Scrivener's Books and Bookbinding, back to top">
+      <svg width="34" height="34" viewBox="0 0 34 34" aria-hidden="true"><rect x="3" y="5" width="9" height="25" fill="none" stroke="#d8b765" stroke-width="1.5"/><rect x="13" y="3" width="8" height="27" fill="none" stroke="#d8b765" stroke-width="1.5"/><rect x="22" y="7" width="9" height="23" fill="none" stroke="#d8b765" stroke-width="1.5" transform="rotate(8 26 18)"/><path d="M5 10h5M15 8h4M5 25h5M15 25h4" stroke="#d8b765"/></svg>
+      <span style="display:block"><b>Scrivener's</b><span>Books &amp; Bookbinding</span></span>
+    </a>
+    <nav aria-label="Main">
+      <a href="#stairs">The floors</a>
+      <a href="#story">Our story</a>
+      <a href="#bindery">Bindery</a>
+      <a href="#visit">Visit</a>
+      <a class="call" href="tel:+44129873100">01298 73100</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+<section class="hero" id="top">
+  <div class="wrap">
+    <div>
+      <p class="kicker">42 High Street · Higher Buxton · since 1997</p>
+      <h1>Five floors, <em>one staircase.</em></h1>
+      <p class="lede">Around 40,000 second-hand and antiquarian books fill a Victorian corner building on Buxton's High Street, from a Victorian kitchen in the cellar to maps and science fiction under the roof. Behind the counter, our own bindery mends what the years have worn.</p>
+      <p class="meta"><span>Second-hand &amp; antiquarian</span><span>In-house bindery</span><span>Open seven days</span></p>
+      <div class="btns">
+        <a class="btn" href="#stairs">Climb the stairs</a>
+        <a class="btn ghost" href="#visit">Plan a visit</a>
+      </div>
+      <p class="status" id="status">Mon–Sat 10am–5pm · Sun 12–4pm</p>
+    </div>
+    <figure class="frame">
+      <img src="img/building-day.jpg" width="1080" height="1350" alt="Scrivener's tall stone corner building on Buxton High Street, with a '5 floors of books' sign on the wall and an open shop door beneath a dark green fascia">
+      <figcaption>Look up: the sign on the wall says it plainly. Five floors of books.</figcaption>
+    </figure>
+  </div>
+</section>
+<svg class="marble-band" viewBox="0 0 1200 46" preserveAspectRatio="none" aria-hidden="true"><rect x="-60" y="-30" width="1320" height="106" fill="url(#mstripes)" filter="url(#marble)"/></svg>
+
+<!-- ============ SIGNATURE: the building cross-section ============ -->
+<section class="stairs paper-grain" id="stairs" aria-labelledby="stairs-title">
+  <div class="wrap">
+    <div class="stairs-head">
+      <div>
+        <p class="kicker">The building, cut open</p>
+        <h2 id="stairs-title">Pick a floor and we'll take you up.</h2>
+      </div>
+      <p>Scrivener's is one tall Victorian house with a single winding staircase. Tap any floor of the drawing, or press a button on the old lift dial, to see what's waiting there.</p>
+    </div>
+
+    <div class="building-grid">
+      <div class="building">
+        <svg id="house" viewBox="0 0 380 610" role="group" aria-label="Cross-section of the five-storey Scrivener's building. Choose a floor.">
+          <!-- sky stays transparent; ground + soil -->
+          <rect x="0" y="428" width="380" height="182" fill="#cdb98f"/>
+          <rect x="0" y="428" width="380" height="182" fill="url(#books)" opacity="0"/>
+          <g fill="#b9a273" opacity=".7"><circle cx="20" cy="470" r="3"/><circle cx="350" cy="500" r="4"/><circle cx="30" cy="560" r="2.5"/><circle cx="360" cy="580" r="3"/><circle cx="12" cy="520" r="2"/></g>
+          <line x1="0" y1="428" x2="380" y2="428" stroke="#5a4a39" stroke-width="3"/>
+          
+
+          <!-- chimney + roof -->
+          <rect x="250" y="18" width="34" height="62" fill="#8c7a5c" stroke="#3d3022" stroke-width="3"/>
+          <rect x="246" y="12" width="42" height="10" fill="#6d5c42" stroke="#3d3022" stroke-width="3"/>
+          <path d="M28 128 L110 52 L270 52 L352 128 Z" fill="#4b4540" stroke="#2a2118" stroke-width="4" stroke-linejoin="round"/>
+
+          <!-- ATTIC (3) -->
+          <g class="floor" data-floor="3" tabindex="0" role="button" aria-label="Attic, third floor">
+            <path class="room" d="M62 128 L124 72 L256 72 L318 128 Z" stroke="#3d3022" stroke-width="2"/>
+            <path class="glow" d="M62 128 L124 72 L256 72 L318 128 Z" fill="none" stroke="#b48a35" stroke-width="5"/>
+            <rect x="110" y="96" width="88" height="30" fill="url(#books)"/>
+            <!-- rolled map -->
+            <g transform="translate(212 104)"><rect width="34" height="20" fill="#eadcbd" stroke="#8a6a26"/><path d="M4 6h10M4 12h22M18 6l6 6" stroke="#6e1f22" stroke-width="1.4" fill="none"/></g>
+            <text class="flabel" x="190" y="90" text-anchor="middle">ATTIC · 3</text>
+          </g>
+
+          <!-- walls -->
+          <rect x="40" y="128" width="300" height="300" fill="none" stroke="#2a2118" stroke-width="6"/>
+
+          <!-- SECOND (2) -->
+          <g class="floor" data-floor="2" tabindex="0" role="button" aria-label="Second floor">
+            <rect class="room" x="43" y="131" width="294" height="94"/>
+            <rect class="glow" x="46" y="134" width="288" height="88" fill="none" stroke="#b48a35" stroke-width="4"/>
+            <rect x="62" y="172" width="132" height="30" fill="url(#books)"/>
+            <!-- harmonium -->
+            <g transform="translate(200 172)"><rect width="40" height="30" fill="#5a3a1f" stroke="#2a2118"/><rect x="3" y="4" width="34" height="7" fill="#f4ecd9"/><path d="M8 4v7M13 4v7M18 4v7M23 4v7M28 4v7M33 4v7" stroke="#2a2118" stroke-width="1.2"/></g>
+            <text class="flabel" x="62" y="158">SECOND · 2</text>
+          </g>
+          <line x1="40" y1="228" x2="340" y2="228" stroke="#2a2118" stroke-width="5"/>
+
+          <!-- FIRST (1) -->
+          <g class="floor" data-floor="1" tabindex="0" role="button" aria-label="First floor">
+            <rect class="room" x="43" y="231" width="294" height="94"/>
+            <rect class="glow" x="46" y="234" width="288" height="88" fill="none" stroke="#b48a35" stroke-width="4"/>
+            <rect x="62" y="272" width="88" height="30" fill="url(#books)"/>
+            <!-- armchair + teacup -->
+            <g transform="translate(160 276)"><rect x="0" y="8" width="34" height="18" rx="4" fill="#6e1f22"/><rect x="0" y="0" width="34" height="12" rx="4" fill="#4e1417"/><rect x="-3" y="8" width="7" height="18" rx="3" fill="#4e1417"/><rect x="30" y="8" width="7" height="18" rx="3" fill="#4e1417"/></g>
+            <g transform="translate(206 286)"><path d="M0 0h14v8a7 7 0 0 1-14 0z" fill="#f4ecd9" stroke="#2a2118"/><path d="M14 3a4 4 0 0 1 0 7" fill="none" stroke="#2a2118"/><path d="M4 -4c0-3 3-3 3-6M9 -4c0-3 3-3 3-6" stroke="#8c7a5c" fill="none"/></g>
+            <text class="flabel" x="62" y="258">FIRST · 1</text>
+          </g>
+          <line x1="40" y1="328" x2="340" y2="328" stroke="#2a2118" stroke-width="5"/>
+
+          <!-- GROUND (G) -->
+          <g class="floor" data-floor="0" tabindex="0" role="button" aria-label="Ground floor and bindery">
+            <rect class="room" x="43" y="331" width="294" height="94"/>
+            <rect class="glow" x="46" y="334" width="288" height="88" fill="none" stroke="#b48a35" stroke-width="4"/>
+            <rect x="62" y="372" width="66" height="30" fill="url(#books)"/>
+            <!-- counter -->
+            <rect x="136" y="392" width="44" height="30" fill="#5a3a1f"/>
+            <!-- bindery press -->
+            <g transform="translate(190 372)"><rect x="0" y="40" width="44" height="14" fill="#3b5f7a"/><rect x="6" y="8" width="32" height="10" fill="#3b5f7a"/><rect x="20" y="-6" width="4" height="46" fill="#2a2118"/><circle cx="22" cy="-8" r="6" fill="#d8b765" stroke="#8a6a26"/><rect x="8" y="30" width="28" height="10" fill="#eadcbd" stroke="#8a6a26"/></g>
+            <text class="flabel" x="62" y="358">GROUND · G</text>
+            <text x="212" y="350" text-anchor="middle" font-family="Cormorant SC, serif" font-size="11" letter-spacing="1.5" fill="#6e1f22">BINDERY</text>
+          </g>
+
+          <!-- CELLAR (C) -->
+          <rect x="40" y="428" width="300" height="104" fill="none" stroke="#2a2118" stroke-width="6"/>
+          <g class="floor" data-floor="-1" tabindex="0" role="button" aria-label="Cellar and Victorian kitchen museum">
+            <rect class="room" x="43" y="431" width="294" height="98"/>
+            <rect class="glow" x="46" y="434" width="288" height="92" fill="none" stroke="#b48a35" stroke-width="4"/>
+            <rect x="62" y="476" width="88" height="30" fill="url(#books)"/>
+            <!-- range cooker -->
+            <g transform="translate(160 466)"><rect x="0" y="0" width="64" height="40" fill="#2f2a26" stroke="#111"/><rect x="6" y="14" width="18" height="18" fill="#4a4440"/><circle cx="15" cy="23" r="5" fill="#b48a35"/><rect x="30" y="14" width="28" height="20" fill="#4a4440"/><rect x="0" y="-6" width="64" height="6" fill="#4a4440"/><rect x="26" y="-34" width="12" height="28" fill="#3a3430"/></g>
+            <text class="flabel" x="62" y="462">CELLAR · C</text>
+          </g>
+
+          <!-- staircase (drawn over floors, decorative) -->
+          <g stroke="#5a3a1f" stroke-width="3" fill="none" pointer-events="none" stroke-linecap="round">
+            <path d="M330 528 L262 432"/><path d="M262 425 L330 332"/><path d="M330 325 L262 232"/><path d="M262 225 L330 132"/><path d="M330 126 L300 96"/>
+          </g>
+          <g stroke="#5a3a1f" stroke-width="1.4" pointer-events="none">
+            <path d="M321 515h10M312 502h10M303 489h10M294 476h10M285 463h10M276 450h10M267 437h10"/>
+            <path d="M268 418h10M277 405h10M286 392h10M295 379h10M304 366h10M313 353h10M322 340h10"/>
+            <path d="M321 312h10M312 299h10M303 286h10M294 273h10M285 260h10M276 247h10M267 234h10"/>
+            <path d="M268 218h10M277 205h10M286 192h10M295 179h10M304 166h10M313 153h10M322 140h10"/>
+          </g>
+
+          <!-- the climber: a small lantern -->
+          <g id="climber" pointer-events="none" style="transition:transform .9s cubic-bezier(.6,0,.3,1)">
+            <circle cx="0" cy="0" r="16" fill="#d8b765" opacity=".35"/>
+            <rect x="-6" y="-9" width="12" height="16" rx="2" fill="#d8b765" stroke="#2a2118" stroke-width="1.5"/>
+            <path d="M-4 -9 q4 -6 8 0" fill="none" stroke="#2a2118" stroke-width="1.5"/>
+            <rect x="-3" y="-5" width="6" height="8" fill="#fff6d0"/>
+          </g>
+        </svg>
+
+        <div class="lift" role="group" aria-label="Choose a floor">
+          <button type="button" data-floor="-1" aria-pressed="false" aria-label="Cellar">C</button>
+          <button type="button" data-floor="0" aria-pressed="true" aria-label="Ground floor">G</button>
+          <button type="button" data-floor="1" aria-pressed="false" aria-label="First floor">1</button>
+          <button type="button" data-floor="2" aria-pressed="false" aria-label="Second floor">2</button>
+          <button type="button" data-floor="3" aria-pressed="false" aria-label="Attic, third floor">3</button>
+        </div>
+        <p class="lift-cap">No lift, of course. Just the stairs, and the floorboards to tell you where you are.</p>
+      </div>
+
+      <div class="panels" aria-live="polite">
+        <article class="panel" data-floor="-1" id="floor-c">
+          <span class="flights" data-flights></span>
+          <div class="level">Below the street</div>
+          <h3>The cellar</h3>
+          <p>Down the last flight is the building's original Victorian kitchen, with its cast-iron range still in place. It has become our small museum: a mock-up parlour of old Buxton posters, bottles and bric-a-brac salvaged from the house over the years.</p>
+          <ul>
+            <li>The original kitchen range, kept where it always stood</li>
+            <li>History, art and sport</li>
+            <li>Fishing, natural history and archaeology</li>
+          </ul>
+          <a class="go" href="#story">How the house filled up with books ↓</a>
+        </article>
+
+        <article class="panel on" data-floor="0" id="floor-g">
+          <span class="flights" data-flights></span>
+          <div class="level">Street level</div>
+          <h3>The ground floor</h3>
+          <p>Through the door on the High Street you'll find the counter, shelves of first editions and the collectable children's books people come back for, from Enid Blyton to Arthur Ransome. At the back, the bindery is usually busy.</p>
+          <ul>
+            <li>First editions and collectable children's books</li>
+            <li>The counter: ask here for anything you can't find</li>
+            <li>Our working bindery, at the rear of the shop</li>
+          </ul>
+          <div class="pfig">
+            <img src="img/counter.jpg" width="1100" height="1467" loading="lazy" alt="The shop counter at Scrivener's, with carved walking sticks propped in front and shelves of books behind">
+            <p>The counter, with books stacked to the ceiling behind it.</p>
+          </div>
+          <a class="go" href="#bindery">Visit the bindery ↓</a>
+        </article>
+
+        <article class="panel" data-floor="1" id="floor-1">
+          <span class="flights" data-flights></span>
+          <div class="level">One flight up</div>
+          <h3>The first floor</h3>
+          <p>On the way up, cards and wrapping paper. At the top, the main fiction and children's rooms, shelves of King Penguins and vintage Puffins, and a tea corner with armchairs where you pay into the honesty box. The large stuffed tiger keeps an eye on things.</p>
+          <ul>
+            <li>Fiction, and the main children's collection</li>
+            <li>King Penguins and vintage Puffins</li>
+            <li>Tea, armchairs and the honesty box</li>
+            <li>Free Story-time for little ones on term-time Tuesday mornings</li>
+          </ul>
+          <div class="pfig">
+            <img src="img/fairy-plate.jpg" width="1100" height="1467" loading="lazy" alt="A colour plate from an old children's book showing fairies gathered under giant white mushrooms, captioned 'Where Mushrooms Grow'">
+            <p>“Where Mushrooms Grow”: a colour plate from one of the old children's books.</p>
+          </div>
+          <a class="go" href="#beyond">Story-time and events ↓</a>
+        </article>
+
+        <article class="panel" data-floor="2" id="floor-2">
+          <span class="flights" data-flights></span>
+          <div class="level">Two flights up</div>
+          <h3>The second floor</h3>
+          <p>Folio Society editions line the stairs on the way. Up here are the quieter rooms: sheet music, plays and poetry, and a harmonium tucked between the shelves. If you can play, you're welcome to.</p>
+          <ul>
+            <li>Folio Society editions</li>
+            <li>Sheet music, plays and poetry</li>
+            <li>A working harmonium, for competent players</li>
+          </ul>
+          <div class="pfig">
+            <img src="img/red-house-mystery.jpg" width="1100" height="825" loading="lazy" alt="Two copies of A. A. Milne's The Red House Mystery in a bright blue cover, standing on a wooden table in the shop">
+            <p>A. A. Milne's <i>The Red House Mystery</i>, one of the finds from the shelves.</p>
+          </div>
+          <a class="go" href="#voices">What visitors say ↓</a>
+        </article>
+
+        <article class="panel" data-floor="3" id="floor-3">
+          <span class="flights" data-flights></span>
+          <div class="level">Under the roof</div>
+          <h3>The attic</h3>
+          <p>The top of the stairs, and the place for people who like to rummage: maps and travel guides, science fiction, and boxes of unusual books nobody has quite managed to file yet.</p>
+          <ul>
+            <li>Maps and travel guides</li>
+            <li>Science fiction</li>
+            <li>Boxes of the unusual</li>
+          </ul>
+          <div class="pfig">
+            <img src="img/locomotive-plate.jpg" width="1600" height="934" loading="lazy" alt="A fold-out engineering plate showing a cut-away steam locomotive in purple, orange and blue">
+            <p>A fold-out locomotive plate: the sort of thing that turns up in the boxes.</p>
+          </div>
+          <a class="go" href="#beyond">Can't make the climb? Browse online ↓</a>
+        </article>
+        <p class="floor-note">Floor guide drawn from visitors' descriptions. Books move about, so if you're after something particular, just ask at the counter.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ STORY: card catalogue ============ -->
+<section class="story" id="story" aria-labelledby="story-title">
+  <div class="wrap">
+    <div class="intro">
+      <p class="kicker">From the card catalogue</p>
+      <h2 id="story-title">How a bookbinding hobby took over a Victorian house.</h2>
+      <p>Every good second-hand bookshop keeps a few stories in a drawer. Pull a card to read ours.</p>
+      <figure class="snowpic">
+        <img src="img/building-snow.jpg" width="788" height="971" loading="lazy" alt="Scrivener's corner building at dusk in winter, snow on the pavement and the shop windows lit up warmly">
+        <figcaption>A snowy evening on the High Street. Fitting, given how we arrived.</figcaption>
+      </figure>
+    </div>
+
+    <div>
+      <div class="cabinet">
+        <div class="drawer">
+          <div class="tabs" role="tablist" aria-label="Story cards">
+            <button role="tab" id="t1" aria-controls="c1" aria-selected="true">Teacher</button>
+            <button role="tab" id="t2" aria-controls="c2" aria-selected="false" tabindex="-1">Over Haddon</button>
+            <button role="tab" id="t3" aria-controls="c3" aria-selected="false" tabindex="-1">Snow</button>
+            <button role="tab" id="t4" aria-controls="c4" aria-selected="false" tabindex="-1">The key</button>
+            <button role="tab" id="t5" aria-controls="c5" aria-selected="false" tabindex="-1">Bindery</button>
+            <button role="tab" id="t6" aria-controls="c6" aria-selected="false" tabindex="-1">Today</button>
+          </div>
+          <div class="drawer-front"><span class="label">SCR · 1997 –</span><span class="pull"></span></div>
+        </div>
+      </div>
+
+      <div class="cards">
+        <article class="card on" role="tabpanel" id="c1" aria-labelledby="t1">
+          <div class="no"><span>Card 1 of 6</span><span>Scrivener, A.</span></div>
+          <h3>An art teacher with a bindery habit</h3>
+          <p>Alastair Scrivener taught art, and bound books as a hobby. When he retired early, the hobby became the job: bookbinding and second-hand books, full time.</p>
+          <p class="src">Source: Derbyshire Life / Great British Life</p>
+          <span class="hole"></span>
+        </article>
+        <article class="card" role="tabpanel" id="c2" aria-labelledby="t2">
+          <div class="no"><span>Card 2 of 6</span><span>Over Haddon</span></div>
+          <h3>First, a craft centre in the Peak</h3>
+          <p>Before Buxton, the business lived in a craft centre at Over Haddon, near Bakewell. After about a year of selling second-hand books there, it needed more room.</p>
+          <p class="src">Source: Derbyshire Life / Great British Life</p>
+          <span class="hole"></span>
+        </article>
+        <article class="card" role="tabpanel" id="c3" aria-labelledby="t3">
+          <div class="no"><span>Card 3 of 6</span><span>1997 · High St</span></div>
+          <h3>Moved in through the snow</h3>
+          <p>The move to 42 High Street happened on a snowy winter afternoon, with a few hundred books. Today the same building holds around forty thousand.</p>
+          <p class="src">Sources: Derbyshire Life; The Shopkeepers</p>
+          <span class="hole"></span>
+        </article>
+        <article class="card" role="tabpanel" id="c4" aria-labelledby="t4">
+          <div class="no"><span>Card 4 of 6</span><span>Customers, lost</span></div>
+          <h3>Why there's a key by the door</h3>
+          <p>Five floors make it easy to lose track of time. In the early years, customers were locked in overnight four times. After that, a key was hung up so readers could let themselves out.</p>
+          <p class="src">Source: Derbyshire Life / Great British Life</p>
+          <span class="hole"></span>
+        </article>
+        <article class="card" role="tabpanel" id="c5" aria-labelledby="t5">
+          <div class="no"><span>Card 5 of 6</span><span>Bindery, the</span></div>
+          <h3>Holly, Janet and the bench at the back</h3>
+          <p>Holly, who studied calligraphy and bookbinding, joined a few years after the move; Janet, an old school friend of hers, followed and learned on the job. Work comes to their bench from across the country and abroad.</p>
+          <p class="src">Sources: Derbyshire Life; scrivenersbooks.co.uk</p>
+          <span class="hole"></span>
+        </article>
+        <article class="card" role="tabpanel" id="c6" aria-labelledby="t6">
+          <div class="no"><span>Card 6 of 6</span><span>Now</span></div>
+          <h3>Still climbing</h3>
+          <p>The Guardian named Scrivener's among its ten best second-hand bookshops. These days there's free Story-time for toddlers, meet-the-author mornings, and a part in the Buxton Festival Fringe.</p>
+          <p class="src">Sources: The Guardian (via inkl); scrivenersbooks.co.uk; Explore Buxton</p>
+          <span class="hole"></span>
+        </article>
+        <div class="cat-nav">
+          <button type="button" id="prevCard">← Previous card</button>
+          <button type="button" id="nextCard">Next card →</button>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+<svg class="marble-band tall" viewBox="0 0 1200 90" preserveAspectRatio="none" aria-hidden="true"><rect x="-60" y="-30" width="1320" height="150" fill="url(#mstripes)" filter="url(#marble)" transform="scale(-1 1) translate(-1200 0)"/></svg>
+
+<!-- ============ BINDERY ============ -->
+<section class="bindery" id="bindery" aria-labelledby="bindery-title">
+  <div class="wrap">
+    <div class="bind-pics">
+      <figure class="a">
+        <img src="img/bindery-press.jpg" width="1024" height="1280" loading="lazy" alt="An old blue cast-iron book press with a brass handle in the Scrivener's bindery, rolls of decorative paper and tools on shelves behind">
+        <figcaption>The press, and the paper store behind it.</figcaption>
+      </figure>
+      <figure class="b">
+        <img src="img/marbled-binding.jpg" width="1100" height="1547" loading="lazy" alt="An old half-leather binding with marbled paper boards in green, red and gold, worn at the corners">
+        <figcaption>Marbled boards and leather: the kind of book that comes in for help.</figcaption>
+      </figure>
+    </div>
+    <div>
+      <p class="kicker">Books &amp; Bookbinding</p>
+      <h2 id="bindery-title">The bindery behind the counter.</h2>
+      <p>The second half of our name is a working bench at the back of the ground floor. Holly and Janet repair, rebind and restore books for people across the country and further afield, and now and then something very old indeed.</p>
+      <p>A herbal by the German botanist Leonhard Fuchs, from around 1540, once arrived here with no covers at all, and left rebound. When a book carries an earlier binder's ticket or bookplate, we keep it and put it back.</p>
+      <div class="ask">
+        <h3>Ask us about</h3>
+        <span>Repairs to spines, joints and pages</span>
+        <span>Rebinding and restoration</span>
+        <span>New bindings</span>
+        <span>Boxes and slipcases made to order</span>
+        <span>Handmade books and albums</span>
+        <span>Whether your book is worth mending</span>
+      </div>
+      <div class="callout">
+        <svg width="28" height="28" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z" fill="#d8b765"/></svg>
+        <p>For bindery and restoration enquiries, ring the shop on <a href="tel:+44129873100">01298 73100</a> Monday to Friday after 11am to speak to Holly or Janet. Good work takes time and there's often a queue, so it's worth calling early.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ VOICES ============ -->
+<section class="voices paper-grain" id="voices" aria-labelledby="voices-title">
+  <div class="wrap">
+    <div class="voices-head">
+      <div>
+        <p class="kicker">Left in the visitors' book</p>
+        <h2 id="voices-title">What readers say on the way out.</h2>
+      </div>
+      <p class="rating"><b>4.8</b> from 544 Google reviews</p>
+    </div>
+    <div class="slips">
+      <figure class="slip">
+        <blockquote>“Super secondhand / collectable bookshop, large selection (5 floors!), quirky decor, helpful staff.”</blockquote>
+        <footer>Dave E. · Google review</footer>
+      </figure>
+      <figure class="slip">
+        <blockquote>“This bookshop is the stuff of every bibliophile's dreams…”</blockquote>
+        <footer>Camilla Z. · Google review</footer>
+      </figure>
+      <figure class="slip">
+        <blockquote>“Exceptional range of 2nd hand books. Staff extremely friendly &amp; helpful.”</blockquote>
+        <footer>Mick W. · Google review</footer>
+      </figure>
+    </div>
+    <p class="more">One more, for practical visitors: “plus a toilet hidden on the second floor.” (Lee H., Google)</p>
+  </div>
+</section>
+
+<!-- ============ BEYOND THE SHELVES ============ -->
+<section class="beyond" id="beyond" aria-labelledby="beyond-title">
+  <div class="wrap">
+    <p class="kicker">Beyond the shelves</p>
+    <h2 id="beyond-title">Story-time, selling your books, and browsing from home.</h2>
+    <div class="beyond-grid">
+      <div class="leaf">
+        <h3>Story-time &amp; events</h3>
+        <p>Free Story-time for pre-schoolers and toddlers runs on term-time Tuesday mornings. We also host meet-the-author mornings and take part in the Buxton Festival Fringe. Follow us on <a href="https://www.instagram.com/scrivenersbookshop" rel="noopener">Instagram</a> or <a href="https://www.facebook.com/scrivenersbooks" rel="noopener">Facebook</a> for dates.</p>
+      </div>
+      <div class="leaf">
+        <h3>Books to sell?</h3>
+        <p>We're always interested. Email <a href="mailto:books@scrivenersbooks.co.uk?subject=Books%20for%20sale">books@scrivenersbooks.co.uk</a> with a short description of what you have, and we'll get back to you.</p>
+      </div>
+      <div class="leaf">
+        <h3>Rare stock online</h3>
+        <p>First editions, rare and antiquarian books are listed in our AbeBooks shop, so you can browse from anywhere and have them posted.</p>
+        <p><a class="btn dark" href="https://www.abebooks.co.uk/scriveners-books-and-bookbinding-derbyshire/52205647/sf" rel="noopener">Browse on AbeBooks</a></p>
+      </div>
+    </div>
+    <div class="window-strip">
+      <img src="img/window.jpg" width="1100" height="1375" loading="lazy" alt="The Scrivener's shop window under gold 'Books & Bookbinding' lettering, decorated for Halloween with books, paper bats and sugar skulls, and pots of plants in front">
+      <img src="img/hanging-sign.jpg" width="1024" height="1280" loading="lazy" alt="The hanging pub-style sign outside the shop, reading 'Scrivener's Books & Bookbinding' with a drawing of a bookcase and columns">
+      <img src="img/shopfront-night.jpg" width="1100" height="825" loading="lazy" alt="The shopfront at night, the lit window crammed with books beneath the gold fascia lettering">
+    </div>
+  </div>
+</section>
+
+<!-- ============ VISIT ============ -->
+<section class="visit" id="visit" aria-labelledby="visit-title">
+  <div class="wrap">
+    <p class="kicker">Find us</p>
+    <h2 id="visit-title">On the corner of the High Street, Higher Buxton.</h2>
+    <div class="visit-grid">
+      <div>
+        <h3>Address</h3>
+        <address>Scrivener's Books &amp; Bookbinding<br>42 High Street<br>Buxton, Derbyshire<br>SK17 6HB</address>
+        <ul class="contact-list">
+          <li><small>Telephone</small><a href="tel:+44129873100">01298 73100</a></li>
+          <li><small>Email</small><a href="mailto:books@scrivenersbooks.co.uk">books@scrivenersbooks.co.uk</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>Opening hours</h3>
+        <table class="hours" id="hours">
+          <tbody>
+            <tr data-d="1"><td>Monday</td><td>10am – 5pm</td></tr>
+            <tr data-d="2"><td>Tuesday</td><td>10am – 5pm</td></tr>
+            <tr data-d="3"><td>Wednesday</td><td>10am – 5pm</td></tr>
+            <tr data-d="4"><td>Thursday</td><td>10am – 5pm</td></tr>
+            <tr data-d="5"><td>Friday</td><td>10am – 5pm</td></tr>
+            <tr data-d="6"><td>Saturday</td><td>10am – 5pm</td></tr>
+            <tr data-d="0"><td>Sunday</td><td>12pm – 4pm</td></tr>
+          </tbody>
+        </table>
+        <p class="hours-src">Bank holidays may differ; ring ahead if you're travelling far.</p>
+      </div>
+      <div class="mapcard">
+        <svg viewBox="0 0 360 230" role="img" aria-label="Illustrated map marking Scrivener's at 42 High Street, Buxton">
+          <rect width="360" height="230" fill="#f4ecd9"/>
+          <g stroke="#dcc9a2" stroke-width="1">
+            <path d="M0 40h360M0 90h360M0 140h360M0 190h360M60 0v230M140 0v230M220 0v230M300 0v230"/>
+          </g>
+          <path d="M-10 168 C 80 150, 150 130, 210 112 S 320 70, 380 52" fill="none" stroke="#b48a35" stroke-width="22" stroke-linecap="round" opacity=".5"/>
+          <path d="M-10 168 C 80 150, 150 130, 210 112 S 320 70, 380 52" fill="none" stroke="#fff" stroke-width="2" stroke-dasharray="8 8"/>
+          <text font-family="Cormorant SC, serif" font-size="15" letter-spacing="3" fill="#5a4a39" transform="translate(54 140) rotate(-12)">HIGH STREET</text>
+          <g transform="translate(212 104)">
+            <path d="M0 0c-12-16-18-24-18-32a18 18 0 0 1 36 0c0 8-6 16-18 32z" fill="#6e1f22" stroke="#2a2118" stroke-width="1.5"/>
+            <circle cx="0" cy="-32" r="7" fill="#f4ecd9"/>
+          </g>
+          <rect x="226" y="40" width="118" height="36" fill="#13261d"/>
+          <text x="285" y="56" text-anchor="middle" font-family="Cormorant SC, serif" font-size="13" letter-spacing="1.5" fill="#d8b765">SCRIVENER'S</text>
+          <text x="285" y="70" text-anchor="middle" font-family="EB Garamond, serif" font-size="11" fill="#f4ecd9">No. 42 · SK17 6HB</text>
+          <g transform="translate(36 44)" font-family="Cormorant SC, serif" font-size="11" fill="#5a4a39">
+            <circle r="18" fill="none" stroke="#5a4a39"/>
+            <path d="M0 -16 L4 0 L0 16 L-4 0 Z" fill="#6e1f22"/>
+            <text y="-22" text-anchor="middle">N</text>
+          </g>
+          <text x="20" y="214" font-family="EB Garamond, serif" font-style="italic" font-size="12" fill="#5a4a39">Higher Buxton, in the Peak District · not to scale</text>
+        </svg>
+        <a class="btn dark" href="https://www.google.com/maps/dir/?api=1&amp;destination=Scrivener%27s%20Books%20%26%20Bookbinding%2C%2042%20High%20St%2C%20Buxton%20SK17%206HB" rel="noopener">Directions in Google Maps</a>
+      </div>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer class="foot">
+  <div class="wrap">
+    <p style="margin:0">© Scrivener's Books &amp; Bookbinding · 42 High Street, Buxton SK17 6HB · <a href="tel:+44129873100">01298 73100</a></p>
+    <nav aria-label="Elsewhere">
+      <a href="https://www.abebooks.co.uk/scriveners-books-and-bookbinding-derbyshire/52205647/sf" rel="noopener">AbeBooks</a>
+      <a href="https://www.instagram.com/scrivenersbookshop" rel="noopener">Instagram</a>
+      <a href="https://www.facebook.com/scrivenersbooks" rel="noopener">Facebook</a>
+      <a href="https://www.x.com/scrivenersbooks" rel="noopener">X</a>
+    </nav>
+  </div>
+</footer>
+
+<script src="vendor/gsap.min.js"></script>
+<script src="vendor/ScrollTrigger.min.js"></script>
+<script src="vendor/lenis.min.js"></script>
+<script>
+(function(){
+  document.documentElement.classList.add('js');
+  var reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+  /* ---------- open / closed status (UK time) ---------- */
+  try{
+    var parts = new Intl.DateTimeFormat('en-GB',{timeZone:'Europe/London',weekday:'short',hour:'numeric',minute:'numeric',hour12:false}).formatToParts(new Date());
+    var get = function(t){var p=parts.find(function(x){return x.type===t});return p?p.value:''};
+    var map={Sun:0,Mon:1,Tue:2,Wed:3,Thu:4,Fri:5,Sat:6};
+    var d = map[get('weekday')], h = parseInt(get('hour'),10)%24, m = parseInt(get('minute'),10), now=h+m/60;
+    var open = d===0?12:10, close = d===0?16:17;
+    var row = document.querySelector('#hours tr[data-d="'+d+'"]'); if(row) row.classList.add('today');
+    var s = document.getElementById('status');
+    var fmt = function(x){return x===12?'12pm':(x>12?(x-12)+'pm':x+'am')};
+    if(now>=open && now<close) s.innerHTML='<b>Open now</b> · until '+fmt(close)+' today';
+    else if(now<open) s.innerHTML='<b>Opens at '+fmt(open)+'</b> today · Mon–Sat 10–5, Sun 12–4';
+    else s.innerHTML='<b>Closed for today</b> · back tomorrow at '+fmt(d===6?12:10);
+  }catch(e){}
+
+  /* ---------- the staircase ---------- */
+  var order = [-1,0,1,2,3];
+  var landing = {'-1':{x:300,y:512},'0':{x:300,y:410},'1':{x:300,y:310},'2':{x:300,y:210},'3':{x:290,y:112}};
+  var names = {'-1':'the cellar','0':'the ground floor','1':'the first floor','2':'the second floor','3':'the attic'};
+  var climber = document.getElementById('climber');
+  var floors = document.querySelectorAll('#house .floor');
+  var liftBtns = document.querySelectorAll('.lift button');
+  var panels = document.querySelectorAll('.panel');
+  var current = 0;
+  function place(f){var p=landing[f];climber.style.transform='translate('+p.x+'px,'+p.y+'px)';}
+  function go(f, focusPanel){
+    f = parseInt(f,10);
+    var diff = f - current;
+    floors.forEach(function(g){g.classList.toggle('on', parseInt(g.dataset.floor,10)===f)});
+    liftBtns.forEach(function(b){b.setAttribute('aria-pressed', parseInt(b.dataset.floor,10)===f ? 'true':'false')});
+    panels.forEach(function(p){
+      var on = parseInt(p.dataset.floor,10)===f;
+      p.classList.toggle('on', on);
+      if(on){
+        var fl = p.querySelector('[data-flights]');
+        if(fl){
+          var n=Math.abs(diff);
+          fl.textContent = n===0 ? 'You are here' : (diff>0?'↑ ':'↓ ')+n+(n===1?' flight':' flights')+(diff>0?' up':' down');
+        }
+      }
+    });
+    place(f);
+    current = f;
+    if(focusPanel && window.innerWidth<900){
+      var target = document.querySelector('.panel.on');
+      if(target){ var y = target.getBoundingClientRect().top + window.scrollY - 80;
+        if(window.__lenis && !reduce) window.__lenis.scrollTo(y); else window.scrollTo({top:y,behavior:reduce?'auto':'smooth'}); }
+    }
+  }
+  floors.forEach(function(g){
+    g.addEventListener('click',function(){go(g.dataset.floor,true)});
+    g.addEventListener('keydown',function(e){ if(e.key==='Enter'||e.key===' '){e.preventDefault();go(g.dataset.floor,false)} });
+  });
+  liftBtns.forEach(function(b){ b.addEventListener('click',function(){go(b.dataset.floor,false)}) });
+  document.getElementById('house').addEventListener('keydown',function(e){
+    if(e.key==='ArrowUp'||e.key==='ArrowDown'){
+      e.preventDefault();
+      var i = order.indexOf(current) + (e.key==='ArrowUp'?1:-1);
+      if(i>=0 && i<order.length){ go(order[i]); var g=document.querySelector('#house .floor[data-floor="'+order[i]+'"]'); if(g) g.focus(); }
+    }
+  });
+  climber.style.transition='none'; go(0);
+  requestAnimationFrame(function(){ climber.style.transition = reduce ? 'none' : 'transform .9s cubic-bezier(.6,0,.3,1)'; });
+
+  /* ---------- card catalogue ---------- */
+  var tabs = Array.prototype.slice.call(document.querySelectorAll('.tabs [role="tab"]'));
+  var cards = document.querySelectorAll('.card');
+  var idx = 0;
+  function show(i, focus){
+    idx = (i+tabs.length)%tabs.length;
+    tabs.forEach(function(t,k){ t.setAttribute('aria-selected', k===idx?'true':'false'); t.tabIndex = k===idx?0:-1; });
+    cards.forEach(function(c,k){ c.classList.toggle('on', k===idx) });
+    if(focus) tabs[idx].focus();
+  }
+  tabs.forEach(function(t,k){
+    t.addEventListener('click',function(){show(k)});
+    t.addEventListener('keydown',function(e){
+      if(e.key==='ArrowRight'){e.preventDefault();show(idx+1,true)}
+      if(e.key==='ArrowLeft'){e.preventDefault();show(idx-1,true)}
+    });
+  });
+  document.getElementById('nextCard').addEventListener('click',function(){show(idx+1)});
+  document.getElementById('prevCard').addEventListener('click',function(){show(idx-1)});
+  /* swipe on cards */
+  var sx=null; var cardsBox=document.querySelector('.cards');
+  cardsBox.addEventListener('touchstart',function(e){sx=e.touches[0].clientX},{passive:true});
+  cardsBox.addEventListener('touchend',function(e){ if(sx===null)return; var dx=e.changedTouches[0].clientX-sx; if(Math.abs(dx)>50) show(idx+(dx<0?1:-1)); sx=null; });
+
+  /* ---------- smooth scroll + reveals ---------- */
+  if(reduce) return;
+  if(window.Lenis){
+    var lenis = new Lenis({lerp:.1});
+    window.__lenis = lenis;
+    function raf(t){lenis.raf(t);requestAnimationFrame(raf)}
+    requestAnimationFrame(raf);
+    document.querySelectorAll('a[href^="#"]').forEach(function(a){
+      a.addEventListener('click',function(e){
+        var id=a.getAttribute('href'); if(id.length<2) return;
+        var el=document.querySelector(id); if(!el) return;
+        e.preventDefault(); lenis.scrollTo(el,{offset:-64});
+      });
+    });
+  }
+  if(window.gsap && window.ScrollTrigger){
+    gsap.registerPlugin(ScrollTrigger);
+    if(window.__lenis) window.__lenis.on('scroll', ScrollTrigger.update);
+    gsap.from('.hero h1, .hero .lede, .hero .meta, .hero .btns',{y:24,duration:.9,stagger:.12,ease:'power2.out'});
+    gsap.from('.frame',{y:40,rotate:4,duration:1.1,ease:'power2.out',delay:.2});
+    /* the drawer slides out of the cabinet when it comes into view */
+    gsap.from('.cabinet',{y:30,duration:.8,ease:'power2.out',scrollTrigger:{trigger:'.cabinet',start:'top 90%',once:true}});
+    document.querySelectorAll('.stairs-head, .bindery .wrap > div:last-child, .voices-head, .slip, .leaf, .visit-grid > div, .story .intro').forEach(function(el){
+      gsap.from(el,{y:30,duration:.8,ease:'power2.out',scrollTrigger:{trigger:el,start:'top 92%',once:true}});
+    });
+    gsap.from('.bind-pics figure',{y:50,duration:1,stagger:.15,ease:'power2.out',scrollTrigger:{trigger:'.bind-pics',start:'top 88%',once:true}});
+  }
+})();
+</script>
+</body>
+</html>
